@@ -34,6 +34,6 @@
     "@hono/zod-openapi": "^1.7.0",
     "@scalar/hono-api-reference": "^0.12.34",
     "hono": "^4.13.27",
-    "marked": "^17.0.4"
+    "marked": "^18.4.1"
   }
 }
