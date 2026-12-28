@@ -23,16 +23,16 @@
     "@vitest/coverage-istanbul": "^4.1.12",
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
-    "globals": "^17.15.0",
+    "globals": "^17.15.1",
     "prettier": "^3.10.3",
     "typescript": "^5.5.2",
-    "typescript-eslint": "^8.76.0",
+    "typescript-eslint": "^8.77.0",
     "vitest": "^4.1.12",
-    "wrangler": "^4.176.0"
+    "wrangler": "^4.177.0"
   },
   "dependencies": {
-    "@hono/zod-openapi": "^1.6.4",
-    "@scalar/hono-api-reference": "^0.12.33",
+    "@hono/zod-openapi": "^1.7.0",
+    "@scalar/hono-api-reference": "^0.12.34",
     "hono": "^4.13.27",
     "marked": "^17.0.4"
   }
